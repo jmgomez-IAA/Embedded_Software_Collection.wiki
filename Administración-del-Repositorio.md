@@ -1,5 +1,6 @@
 La estructura de carpetas del proyecto debe ser:
-``
+
+```
 .
    |-bin
    |-build
@@ -17,7 +18,7 @@ La estructura de carpetas del proyecto debe ser:
    |-----start
    |-------atmega328p
    |---util
-``
+```
 hal
 --
 Capa de abstraccion del hardware de la plataforma. Incuye dispisitivos perifericos (led, botones, sensores, ...).
