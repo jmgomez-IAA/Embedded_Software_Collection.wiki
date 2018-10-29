@@ -45,3 +45,15 @@ Siempre existira una rama master y una development. Sobre la rama master no se d
 git checkout -b development 
 Desde la rama development se crearan subramas para desarrollar cada una de las tareas.
 git checkout -b 
+
+Para hacer merges de ficheros individuales de una rama a otra:
+A simple command already solved the problem for me if I assume that all changes are committed in both branches A and B:
+
+```bash
+~]# git checkout A
+~]# git checkout --patch B f
+```
+
+The first command switches into branch A, into where I want to merge B's version of the file f. The second command patches the file f with f of HEAD of B. You may even accept/discard single parts of the patch. Instead of B you can specify any commit here, it does not have to be HEAD.
+
+Community edit: If the file f on B does not exist on A yet, then omit the --patch option. Otherwise, you'll get a "No Change." message.
